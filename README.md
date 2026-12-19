@@ -3,8 +3,7 @@
   
   <h3>Full-Stack and Mobile Application Developer</h3>
   <p><i>Turning complex problems into elegant, high-performance digital solutions.</i></p>
-  <p>
-    <a href="https://linkedin.com/in/abubeker-behre-3a6a27394/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <p> 
     <a href="mailto:abukiw86@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
   </p>
 </div>
@@ -22,7 +21,7 @@ I am a **Full-Stack Mobile Developer**   specializing in creating seamless user 
 
 ###  Tech Stack & Tools
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=flutter,dart,kotlin,jetpack-compose,html,css,js,php,mysql,firebase,git,github,vscode,postman,figma" />
+  <img src="https://skillicons.dev/icons?i=flutter,dart,kotlin,html,css,js,php,mysql,firebase,git,github,vscode,postman,figma,linux,kali-linux" />
 </div>
 
 ---
